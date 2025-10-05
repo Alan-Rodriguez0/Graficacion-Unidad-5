@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="anchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.eduardsystems.animacionporcomputadora.controller.InterpolatedRotoscopingController">
+   <children>
+      <Label fx:id="lblInterpolates" layoutX="149.0" layoutY="14.0" text=" Interpolated rotoscoping" textFill="#0667b7">
+         <font>
+            <Font name="System Bold" size="25.0" />
+         </font></Label>
+      <Button fx:id="btnPlayPause" layoutX="282.0" layoutY="362.0" mnemonicParsing="false" onAction="#onPlayPause" style="-fx-background-color: #b2dcff;" text="Play">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Button>
+      <Button fx:id="btnVolver" layoutX="536.0" layoutY="361.0" mnemonicParsing="false" onAction="#onVolver" style="-fx-background-color: #FF7D29;" text="Volver">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Button>
+   </children>
+</AnchorPane>
